@@ -139,15 +139,16 @@ END
 ```
 ## OUTPUT(Descending order)
 
-<img width="587" height="437" alt="image" src="https://github.com/user-attachments/assets/c86f62b7-2419-42b1-bba2-56895acd1f58" />
-<img width="442" height="188" alt="image" src="https://github.com/user-attachments/assets/78a45a94-76f4-4379-8ae9-7149daff81ab" />
+<img width="587" height="437" alt="image" src="https://github.com/user-attachments/assets/c7f8f1a6-b3b8-4abe-bead-d73779f40140" />
+<img width="442" height="188" alt="image" src="https://github.com/user-attachments/assets/ab94deda-ac6e-4008-a30e-a2ae431c41ea" />
 
 
-<img width="442" height="188" alt="image" src="https://github.com/user-attachments/assets/b92ec1c5-ecd4-4602-8786-6e375b371557" />
+<img width="442" height="188" alt="image" src="https://github.com/user-attachments/assets/20a7590b-5146-4489-a188-17984e8937af" />
 
 ---
 ## RESULT:
 Thus the sorting of given data was done using 8051 keil software.
-<img width="587" height="437" alt="image" src="https://github.com/user-attachments/assets/c86f62b7-2419-42b1-bba2-56895acd1f58" />
-<img width="442" height="188" alt="image" src="https://github.com/user-attachments/assets/78a45a94-76f4-4379-8ae9-7149daff81ab" />
+<img width="587" height="437" alt="image" src="https://github.com/user-attachments/assets/d8276a15-5377-4847-b16a-6860a20c5f43" />
+<img width="442" height="188" alt="image" src="https://github.com/user-attachments/assets/af293dd1-4535-4e85-9656-fe51f3ab78ab" />
+
 
